@@ -79,7 +79,7 @@ This project provided hands-on experience in analyzing water quality data using 
 
 The following visualizations were created during the analysis to explore water quality parameters, understand data distributions, identify potential outliers, and examine relationships between variables.
 
-### 1. pH Distribution
+### 1. pH Value Distribution
 ![pH Distribution](images/ph_distribution.png)
 
 ### 2. Dissolved Oxygen by Temperature Category (Outlier Analysis)
@@ -88,5 +88,5 @@ The following visualizations were created during the analysis to explore water q
 ### 3. Correlation Heatmap
 ![Correlation Heatmap](images/correlation_heatmap.png)
 
-### 4. Histogram
+### 4. pH Category Distribution
 ![Histogram](images/histogram.png)
